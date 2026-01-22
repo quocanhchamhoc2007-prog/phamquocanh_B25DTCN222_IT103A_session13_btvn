@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px ;
+}
+.logo {
+    padding: 5px 20px;
+    font-weight: 900;
+}
+nav {
+     display: flex;
+     gap: 20px;
+}
+nav a {
+   
+    text-decoration: none;
+   
+}
+.Khct {
+    background-color: rgb(174, 173, 173);
+    color: #5652E9;
+    border-radius: 20px;
+}
+.tk {
+    padding: 5px 20px;
+    font-weight: 900;
+}
+.baner {
+    background-color: #5652E9;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+.baner P {
+    opacity: 0.5;
+}
+@media (max-width: 768px) {
+    header {
+     background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    }
+    nav {
+        width: 100%;          
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 12px 0;
+    }
+}
+
+    .baner {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }

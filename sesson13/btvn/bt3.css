@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+}
+.form {
+    background-color: white;
+    width: 60%;
+    margin-left: 400px;
+    padding: 30px;
+}
+.tile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tile p {
+    opacity: 0.5;
+}
+.name {
+    display: flex;
+}
